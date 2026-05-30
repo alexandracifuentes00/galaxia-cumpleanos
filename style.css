@@ -1,0 +1,408 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    overflow-x:hidden;
+
+    background:
+    linear-gradient(
+    180deg,
+    #ff2f86 0%,
+    #7c1f57 40%,
+    #120812 100%);
+
+    color:white;
+
+    text-align:center;
+
+    min-height:100vh;
+}
+
+
+#btnMusica{
+
+    margin-top:15px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    color:#ff2f86;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 0 15px rgba(255,255,255,.5);
+}
+
+
+.titulo{
+
+    margin-top:20px;
+
+    font-size:2rem;
+
+    text-shadow:
+    0 0 10px #fff,
+    0 0 20px hotpink;
+}
+
+
+#contador{
+
+    margin-top:10px;
+
+    margin-bottom:20px;
+
+    font-size:1.2rem;
+
+    color:#ffd1e8;
+
+    font-weight:bold;
+}
+
+
+.galaxy-card{
+
+    position:relative;
+
+    width:95%;
+
+    max-width:900px;
+
+    height:650px;
+
+    margin:auto;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(
+    circle at center,
+    #1b2735 0%,
+    #090a0f 100%);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,.5);
+}
+
+
+.star-layer{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+    radial-gradient(
+    white 1px,
+    transparent 1px);
+
+    background-size:40px 40px;
+
+    animation:
+    parpadeo 3s infinite;
+}
+
+@keyframes parpadeo{
+
+    50%{
+        opacity:.6;
+    }
+}
+
+.nebula{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(
+    circle,
+    rgba(255,0,128,.15),
+    transparent 60%);
+
+    filter:blur(30px);
+}
+
+
+.sun{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:60px;
+
+    cursor:pointer;
+
+    background:
+    radial-gradient(
+    circle,
+    #ff7eb3,
+    #ff2f86);
+
+    box-shadow:
+    0 0 30px #ff2f86,
+    0 0 70px #ff2f86,
+    0 0 120px #ff2f86;
+
+    animation:
+    latido 1.5s infinite;
+
+    z-index:5;
+}
+
+@keyframes latido{
+
+    50%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1.1);
+    }
+}
+
+
+.photo{
+
+    position:absolute;
+
+    width:95px;
+    height:95px;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    border:3px solid hotpink;
+
+    box-shadow:
+    0 0 15px hotpink,
+    0 0 30px rgba(255,105,180,.5);
+
+    transition:.4s;
+}
+
+.photo:hover{
+
+    transform:scale(1.1);
+}
+
+.photo img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+
+.p1{
+    top:10%;
+    left:15%;
+}
+
+.p2{
+    top:15%;
+    right:15%;
+}
+
+.p3{
+    top:45%;
+    right:10%;
+}
+
+.p4{
+    bottom:12%;
+    right:20%;
+}
+
+.p5{
+    bottom:12%;
+    left:20%;
+}
+
+.p6{
+    top:45%;
+    left:10%;
+}
+
+
+.astronaut{
+
+    position:absolute;
+
+    width:140px;
+
+    left:10px;
+    bottom:10px;
+
+    cursor:pointer;
+
+    z-index:10;
+
+    animation:
+    flotar 4s infinite ease-in-out;
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    rgba(0,0,0,.8);
+
+    z-index:1000;
+}
+
+.modal-box{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:90%;
+
+    max-width:500px;
+
+    background:#111;
+
+    border:2px solid hotpink;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 30px hotpink;
+}
+
+.modal-box h2{
+
+    margin-bottom:15px;
+
+    color:#ff69b4;
+}
+
+.modal-box p{
+
+    line-height:1.7;
+}
+
+.modal-box button{
+
+    margin-top:20px;
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    background:hotpink;
+
+    color:white;
+}
+
+
+@media(max-width:768px){
+
+    .galaxy-card{
+
+        height:550px;
+    }
+
+    .sun{
+
+        width:110px;
+        height:110px;
+
+        font-size:45px;
+    }
+
+    .photo{
+
+        width:75px;
+        height:75px;
+    }
+
+    .astronaut{
+
+        width:100px;
+    }
+
+    .titulo{
+
+        font-size:1.5rem;
+    }
+
+    #contador{
+
+        font-size:1rem;
+    }
+}

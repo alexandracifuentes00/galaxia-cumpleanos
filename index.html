@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Alexandra ❤️ Pablo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Música -->
+
+    <audio id="musica" loop>
+        <source src="musica/Coldplay - Fix You.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="btnMusica"
+        onclick="iniciarMusica()">
+
+        🎵 Iniciar Música
+
+    </button>
+
+    <!-- Título -->
+
+    <h1 class="titulo">
+
+        🚀 Pablo & Alexandra ❤️
+
+    </h1>
+
+    <!-- Contador -->
+
+    <div id="contador"></div>
+
+    <!-- Galaxia -->
+
+    <div class="galaxy-card">
+
+        <div class="star-layer"></div>
+
+        <div class="nebula"></div>
+
+        <!-- Corazón central -->
+
+        <div class="sun" id="sun">
+
+        
+
+        </div>
+
+        <!-- Foto 1 -->
+
+        <div class="photo p1"
+            onclick="showMessage('Gracias por quedarte incluso cuando las cosas no fueron fáciles❤️')">
+
+            <img src="img/foto1.jpeg">
+
+        </div>
+
+        <!-- Foto 2 -->
+
+        <div class="photo p2"
+            onclick="showMessage('Feliz cumpleaños, Gatito. Gracias por ser mi compañero de aventura. 🚀❤️🌹')">
+
+            <img src="img/foto2.jpeg">
+
+        </div>
+
+        <!-- Foto 3 -->
+
+        <div class="photo p3"
+            onclick="showMessage('No necesito momentos perfectos, solo momentos contigo. 💕')">
+
+            <img src="img/foto3.jpeg">
+
+        </div>
+
+        <!-- Foto 4 -->
+
+        <div class="photo p4"
+            onclick="showMessage('Hemos tenido altos y bajos, pero siempre encontramos la forma de seguir caminando juntos. ❤️✨')">
+
+            <img src="img/foto4.jpeg">
+
+        </div>
+
+        <!-- Foto 5 -->
+
+        <div class="photo p5"
+            onclick="showMessage('Gracias por cada abrazo, cada consejo y cada instante que compartimos.🌹💕')">
+
+            <img src="img/foto5.jpeg">
+
+        </div>
+
+        <!-- Foto 6 -->
+
+        <div class="photo p6"
+            onclick="showMessage(' No importa cuántos obstáculos aparezcan, siempre vale la pena seguir construyendo nuestro camino juntos.💕🚀❤️')">
+
+            <img src="img/foto6.jpeg">
+
+        </div>
+
+        <!-- Astronauta -->
+
+        <img src="img/astronauta.png"
+            class="astronaut"
+            onclick="openCard()">
+
+    </div>
+
+    <!-- Modal -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-box">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalText"></p>
+
+            <button onclick="closeModal()">
+
+                Cerrar
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
